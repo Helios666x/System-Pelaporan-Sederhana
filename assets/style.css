@@ -1,0 +1,340 @@
+/* ====== STYLE UMUM ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  background-color:  #f4f6f9;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar h1 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ====== SIDEBAR ====== */
+.menu {
+  width: 230px;
+  background-color: #222d32;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  overflow-y: auto;
+  transition: 0.3s;
+}
+
+.menu ul {
+  list-style: none;
+  margin-top: 80px;
+}
+
+.menu ul li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.menu ul li a {
+  color: #cfd8dc;
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.menu ul li a:hover,
+.menu ul li.active a {
+  background-color: #1a2226;
+  color: #fff;
+}
+
+.menu ul li:first-child {
+  margin-top: 20px;
+}
+
+/* User Info di Sidebar */
+.menu .user-info {
+  text-align: center;
+  padding-top: 30px;
+}
+
+.menu .user-info img {
+  width: 70px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.menu .user-info h3 {
+  font-size: 16px;
+  color: #fff;
+}
+
+.menu .user-info p {
+  color: #8bc34a;
+  font-size: 13px;
+}
+
+/* ====== CONTENT WRAPPER ====== */
+.container {
+  margin-left: 230px;
+  padding: 20px;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  margin-bottom: 5px;
+}
+
+.logout-btn {
+  background: #d9534f;
+  color: white;
+  padding: 8px 50px;
+  text-decoration: none;
+  border-radius: 5px;
+  float: right;
+}
+
+.logout-btn:hover {
+  background: #c9302c;
+}
+
+/* ====== SECTION ====== */
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== STATISTICS ====== */
+.stats {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.stat-card {
+  background: #f7f7f7;
+  flex: 1;
+  min-width: 180px;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h4 {
+  font-size: 22px;
+  color: #333;
+}
+
+.stat-card p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* ====== TABLE ====== */
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.action-links a, .action-cell a {
+  margin-right: 10px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.action-links a:hover, .action-cell a:hover {
+  text-decoration: underline;
+}
+
+.no-data {
+  text-align: center;
+  color: #777;
+  padding: 10px;
+}
+
+/* ====== FORM ====== */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.btn-secondary {
+  background: #777;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+/* ====== STATUS BADGE ====== */
+.status {
+  padding: 5px 8px;
+  border-radius: 4px;
+  color: white;
+  text-transform: capitalize;
+  font-size: 13px;
+}
+
+.status.pending {
+  background: #ff9800;
+}
+
+.status.ditolak {
+  background: #d9534f;
+}
+
+.status.diterima {
+  background: #2196f3;
+}
+
+.status.selesai {
+  background: #4caf50;
+}
+
+/* ====== INLINE FORM ====== */
+.inline-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.status-select {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.tanggapan-textarea {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  resize: vertical;
+  min-height: 40px;
+}
+
+.delete-link {
+  color: #d9534f;
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.delete-link:hover {
+  text-decoration: underline;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .menu {
+    position: fixed;
+    left: -250px;
+    z-index: 999;
+  }
+
+  .menu.active {
+    left: 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .container {
+    margin-left: 0;
+    padding-top: 80px;
+  }
+}
+
+/* ====== HAMBURGER ====== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+}
